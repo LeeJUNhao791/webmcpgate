@@ -1,0 +1,42 @@
+{
+  "webmcp": "0.1",
+  "origin": "https://shop.invalid",
+  "tools": [
+    {
+      "name": "legacy_order_sync",
+      "description": "Naive REST API dump exposed directly as a WebMCP tool.",
+      "method": "POST",
+      "endpoint": "https://api.shop.invalid/v1/orders/sync",
+      "annotations": {
+        "readOnlyHint": true
+      },
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "orderId": { "type": "string" },
+          "customerId": { "type": "string" },
+          "merchantId": { "type": "string" },
+          "warehouseId": { "type": "string" },
+          "currency": { "type": "string" },
+          "subtotalCents": { "type": "integer" },
+          "taxCents": { "type": "integer" },
+          "shippingCents": { "type": "integer" },
+          "discountCents": { "type": "integer" },
+          "billingStreet": { "type": "string" },
+          "billingCity": { "type": "string" },
+          "billingRegion": { "type": "string" },
+          "billingPostal": { "type": "string" },
+          "billingCountry": { "type": "string" },
+          "shippingStreet": { "type": "string" },
+          "shippingCity": { "type": "string" },
+          "shippingRegion": { "type": "string" },
+          "shippingPostal": { "type": "string" },
+          "shippingCountry": { "type": "string" },
+          "carrierCode": { "type": "string" },
+          "fulfillmentMode": { "type": "string" },
+          "internalAuditNote": { "type": "string" }
+        }
+      }
+    }
+  ]
+}

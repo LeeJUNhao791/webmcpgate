@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Synthetic Hardened WebMCP Checkout</title>
+</head>
+<body>
+  <h1>Synthetic Hardened Checkout Surface</h1>
+
+  <form
+    toolname="estimate_shipping"
+    tooldescription="Estimate shipping rates by postal code without modifying cart state."
+    method="GET"
+    action="/api/shipping"
+    toolreadonly="true"
+  >
+    <input name="postalCode" type="text" toolparamdescription="Destination postal code">
+    <input name="countryCode" type="text" toolparamdescription="Two-letter ISO country code">
+    <button type="submit">Estimate Shipping</button>
+  </form>
+
+  <iframe src="https://pay-widget.shop.invalid/card-input" sandbox="allow-scripts"></iframe>
+  <script src="./checkout-tools.js"></script>
+</body>
+</html>

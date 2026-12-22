@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-label="webmcpgate catches unguarded checkout mutation, wildcard postMessage, CSP drift, schema bloat, prompt poisoning, and cookie leaks vs hardened pass">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#111933"/>
+    </linearGradient>
+    <linearGradient id="accentGreen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="accentRed" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="440" rx="16" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="957" height="437" rx="15" fill="none" stroke="#253252" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="36" y="48" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="700">webmcpgate</text>
+  <rect x="200" y="27" width="144" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="272" y="44" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">v0.1.0-preview.1</text>
+  <text x="36" y="76" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">Offline static security, iframe/CSP boundary, and schema-bloat gate for WebMCP (navigator.modelContext)</text>
+
+  <!-- Left Panel: Vulnerable Checkout -->
+  <rect x="36" y="102" width="420" height="248" rx="12" fill="#0f172a" stroke="#7f1d1d" stroke-width="1.5"/>
+  <rect x="52" y="118" width="276" height="24" rx="6" fill="#450a0a"/>
+  <text x="190" y="134" text-anchor="middle" fill="#fca5a5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">VULNERABLE-CHECKOUT (CHECKOUT)</text>
+  <text x="52" y="170" fill="#f87171" font-family="ui-monospace, Consolas, monospace" font-size="22" font-weight="700">FAIL (exit 1)</text>
+  <rect x="278" y="146" width="162" height="28" rx="8" fill="#7f1d1d"/>
+  <text x="359" y="165" text-anchor="middle" fill="#fee2e2" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">7 rules / 16 hits</text>
+  <text x="52" y="192" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="12">examples/vulnerable-checkout (17.37 ms, offline)</text>
+
+  <rect x="52" y="210" width="388" height="12" rx="6" fill="#1e293b"/>
+  <rect x="52" y="210" width="388" height="12" rx="6" fill="url(#accentRed)"/>
+
+  <text x="52" y="244" fill="#fca5a5" font-family="ui-monospace, Consolas, monospace" font-size="11.5">WM101/102: unguarded POST + bogus readOnlyHint</text>
+  <text x="52" y="266" fill="#fca5a5" font-family="ui-monospace, Consolas, monospace" font-size="11.5">WM201/202: postMessage("*") + unsafe CSP/iframe</text>
+  <text x="52" y="288" fill="#fca5a5" font-family="ui-monospace, Consolas, monospace" font-size="11.5">WM301/302: 22-prop dump + U+200B override</text>
+  <text x="52" y="310" fill="#fca5a5" font-family="ui-monospace, Consolas, monospace" font-size="11.5">WM401: leaks document.cookie / localStorage</text>
+  <text x="52" y="332" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="11.5">Emits report.json, report.md, CSP report.html</text>
+
+  <!-- Center Arrow -->
+  <polygon points="468,214 494,226 468,238" fill="#38bdf8"/>
+
+  <!-- Right Panel: Hardened Checkout -->
+  <rect x="504" y="102" width="420" height="248" rx="12" fill="#0f172a" stroke="#134e4a" stroke-width="1.5"/>
+  <rect x="520" y="118" width="260" height="24" rx="6" fill="#064e3b"/>
+  <text x="650" y="134" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">HARDENED-CHECKOUT (CHECKOUT)</text>
+  <text x="520" y="170" fill="#34d399" font-family="ui-monospace, Consolas, monospace" font-size="22" font-weight="700">PASS (exit 0)</text>
+  <rect x="772" y="146" width="136" height="28" rx="8" fill="#065f46"/>
+  <text x="840" y="165" text-anchor="middle" fill="#ecfdf5" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">0 findings</text>
+  <text x="520" y="192" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="12">examples/hardened-checkout (14.66 ms, 0 browser)</text>
+
+  <rect x="520" y="210" width="388" height="12" rx="6" fill="#1e293b"/>
+  <rect x="520" y="210" width="388" height="12" rx="6" fill="url(#accentGreen)"/>
+
+  <text x="520" y="244" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="11.5">requestUserInteraction() + readOnlyHint: false</text>
+  <text x="520" y="266" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="11.5">ALLOWED_ORIGINS.has(event.origin) verified</text>
+  <text x="520" y="288" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11.5">_headers frame-ancestors 'none' + sandboxed iframe</text>
+  <text x="520" y="310" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11.5">3 compact tools (~183 est tokens), clean DTO return</text>
+  <text x="520" y="332" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="11.5">Zero cookies, localStorage, or secret tokens</text>
+
+  <!-- Footer Metrics Strip -->
+  <rect x="36" y="370" width="888" height="46" rx="10" fill="#0f172a" stroke="#1e293b"/>
+  <text x="56" y="398" fill="#38bdf8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600">Pure Python 3.11+ stdlib</text>
+  <text x="246" y="398" fill="#64748b" font-family="ui-monospace, Consolas, monospace" font-size="12">|</text>
+  <text x="266" y="398" fill="#e2e8f0" font-family="ui-monospace, Consolas, monospace" font-size="12">Zero browser execution</text>
+  <text x="456" y="398" fill="#64748b" font-family="ui-monospace, Consolas, monospace" font-size="12">|</text>
+  <text x="476" y="398" fill="#e2e8f0" font-family="ui-monospace, Consolas, monospace" font-size="12">WM1xx-WM4xx rules</text>
+  <text x="640" y="398" fill="#64748b" font-family="ui-monospace, Consolas, monospace" font-size="12">|</text>
+  <text x="660" y="398" fill="#34d399" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600">Exit codes: 0 / 1 / 2</text>
+</svg>

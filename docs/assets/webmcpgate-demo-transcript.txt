@@ -1,0 +1,30 @@
+=== webmcpgate offline static WebMCP contract gate demo ===
+
+[1/3] webmcpgate scan examples/vulnerable-checkout --profile checkout --out <new-dir> (17.37 ms)
+      Result          : FAIL (exit 1) | files=3 tools=3 | blocking=16/16
+      Rule counts     : {"WM101": 2, "WM102": 1, "WM201": 2, "WM202": 3, "WM301": 1, "WM302": 3, "WM401": 4}
+      - WM101 [HIGH] (conf=high) submit_checkout_order @ checkout-tools.js:4
+      - WM101 [HIGH] (conf=high) express_checkout @ index.html:11
+      - WM102 [HIGH] (conf=high) legacy_order_sync @ .well-known/webmcp.json:6
+      - WM201 [HIGH] (conf=high) addEventListener("message", ...) @ checkout-tools.js:41
+      - WM201 [HIGH] (conf=high) postMessage(..., "*") @ checkout-tools.js:43
+      - WM202 [HIGH] (conf=high) <iframe> @ index.html:23
+      - WM202 [HIGH] (conf=high) frame-ancestors @ index.html:5
+      - WM202 [HIGH] (conf=high) script-src @ index.html:5
+      - WM301 [HIGH] (conf=high) legacy_order_sync @ .well-known/webmcp.json:6
+      - WM302 [HIGH] (conf=high) submit_checkout_order.description @ checkout-tools.js:4
+      - WM302 [HIGH] (conf=high) submit_checkout_order.description @ checkout-tools.js:4
+      - WM302 [HIGH] (conf=high) submit_checkout_order.description @ checkout-tools.js:4
+      - WM401 [HIGH] (conf=high) submit_checkout_order:authorization_header @ checkout-tools.js:4
+      - WM401 [HIGH] (conf=high) submit_checkout_order:document.cookie @ checkout-tools.js:4
+      - WM401 [HIGH] (conf=high) submit_checkout_order:hardcoded_secret_token @ checkout-tools.js:4
+      - WM401 [HIGH] (conf=high) submit_checkout_order:localStorage @ checkout-tools.js:4
+      Reports written : report.html, report.json, report.md (create-only, redacted, zero-script CSP HTML)
+
+[2/3] webmcpgate scan examples/hardened-checkout --profile checkout (14.66 ms)
+      Result          : PASS (exit 0) | files=4 tools=3 est_tokens=~183 | findings=0
+
+[3/3] webmcpgate scan examples/hardened-checkout --out <existing-dir>
+      Result          : UNABLE (exit 2) | E_OUTPUT_EXISTS — create-only guard refused existing directory
+
+Total offline scan time: 32.03 ms (synthetic offline checkout examples, zero browser execution, zero network calls)

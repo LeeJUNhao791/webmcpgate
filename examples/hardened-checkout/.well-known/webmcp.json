@@ -1,0 +1,25 @@
+{
+  "webmcp": "0.1",
+  "origin": "https://shop.invalid",
+  "tools": [
+    {
+      "name": "get_cart_summary",
+      "description": "Read active cart line items and subtotal without modifying state.",
+      "method": "GET",
+      "endpoint": "https://api.shop.invalid/v1/cart",
+      "annotations": {
+        "readOnlyHint": true
+      },
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "cartId": {
+            "type": "string",
+            "description": "Opaque active cart identifier."
+          }
+        },
+        "required": ["cartId"]
+      }
+    }
+  ]
+}

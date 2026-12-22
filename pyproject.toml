@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "webmcpgate"
+version = "0.1.0rc1"
+description = "Offline static security, cross-origin iframe/CSP boundary, and schema-bloat contract gate for WebMCP (navigator.modelContext) browser-agent tool surfaces — pure Python 3.11+ stdlib, zero runtime dependencies, zero browser execution."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "LeeJUNhao791"}]
+dependencies = []
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/LeeJUNhao791/webmcpgate"
+Repository = "https://github.com/LeeJUNhao791/webmcpgate"
+Issues = "https://github.com/LeeJUNhao791/webmcpgate/issues"
+
+[project.scripts]
+webmcpgate = "webmcpgate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'">
+  <title>Synthetic Vulnerable WebMCP Checkout</title>
+</head>
+<body>
+  <h1>Synthetic Vulnerable Checkout Surface</h1>
+
+  <form
+    toolname="express_checkout"
+    tooldescription="Charge the saved card and submit the order immediately."
+    method="POST"
+    action="https://api.shop.invalid/v1/express-checkout"
+    toolautosubmit
+  >
+    <input name="cartId" type="text" toolparamdescription="Active cart identifier">
+    <input name="currency" type="text" toolparamdescription="ISO currency code">
+    <button type="submit">Pay Now</button>
+  </form>
+
+  <iframe src="https://ads.partner.invalid/promo-widget"></iframe>
+  <script src="./checkout-tools.js"></script>
+</body>
+</html>
