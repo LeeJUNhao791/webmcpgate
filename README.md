@@ -8,7 +8,7 @@
 
 **Offline static security, cross-origin iframe/CSP boundary, and schema-bloat contract gate for WebMCP (`navigator.modelContext`) browser-agent tool surfaces — pure Python 3.11+ stdlib, zero runtime dependencies, zero browser execution.**
 
-> Install `v0.1.0` in a fresh virtual environment (`pip install .` or editable install). GitHub tag `v0.1.0` matches `pyproject.toml` `0.1.0`; `webmcpgate --version` prints `webmcpgate 0.1.0`.
+> Install `v0.1.0` via PyPI once published (`pip install webmcpgate` / `uvx webmcpgate`) or from source in a fresh virtual environment (`pip install .`). GitHub tag `v0.1.0` matches `pyproject.toml` `0.1.0`; `webmcpgate --version` prints `webmcpgate 0.1.0`.
 
 *Pure Python 3.11+ standard library &middot; Zero third-party runtime dependencies &middot; Zero browser/JS execution &middot; Cross-platform (Linux, macOS, Windows)*
 
@@ -35,6 +35,14 @@ WebMCP (`navigator.modelContext`, declarative `<form toolname="...">`, and `.wel
 
 ## 15-Second Quickstart
 
+### Install from PyPI (once published)
+
+```bash
+# Install into a virtual environment, or run ephemerally with uvx
+pip install webmcpgate
+uvx webmcpgate --version
+```
+
 ### Run without installing
 
 ```bash
@@ -42,7 +50,7 @@ PYTHONPATH=src python -B -m webmcpgate --version
 python -B examples/run_demo.py
 ```
 
-### Editable install (optional)
+### Source / editable install
 
 ```bash
 python -m pip install --no-deps -e .

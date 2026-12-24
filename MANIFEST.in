@@ -1,3 +1,5 @@
 include README.md README.zh-CN.md CHANGELOG.md SECURITY.md CODE_OF_CONDUCT.md CONTRIBUTING.md LICENSE
 recursive-include examples *.py *.html *.js *.json _headers
+include examples/*/.well-known/*.json
+include tests/*.py
 include docs/assets/*.gif docs/assets/*.svg docs/assets/*.txt

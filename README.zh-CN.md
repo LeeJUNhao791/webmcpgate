@@ -8,7 +8,7 @@
 
 **面向 WebMCP（`navigator.modelContext`）浏览器代理工具暴露面的离线静态安全、跨域 iframe/CSP 边界与 Schema 膨胀契约门禁 — 纯 Python 3.11+ 标准库，零第三方运行时依赖，零浏览器执行。**
 
-> 建议在全新虚拟环境中安装 `v0.1.0`（`pip install .` 或可编辑安装）。GitHub 标签 `v0.1.0` 与 `pyproject.toml` 中的 `0.1.0` 一致；`webmcpgate --version` 输出 `webmcpgate 0.1.0`。
+> 发布至 PyPI 后可直接安装 `v0.1.0`（`pip install webmcpgate` / `uvx webmcpgate`），也可在全新虚拟环境中从源码安装（`pip install .`）。GitHub 标签 `v0.1.0` 与 `pyproject.toml` 中的 `0.1.0` 一致；`webmcpgate --version` 输出 `webmcpgate 0.1.0`。
 
 *纯 Python 3.11+ 标准库 &middot; 零第三方运行时依赖 &middot; 零浏览器/JS 运行 &middot; 跨平台（Linux / macOS / Windows）*
 
@@ -35,6 +35,14 @@ WebMCP（`navigator.modelContext`、声明式 `<form toolname="...">` 以及 `.w
 
 ## 15 秒快速上手
 
+### 从 PyPI 安装（发布后可用）
+
+```bash
+# 安装到虚拟环境，或通过 uvx 临时运行
+pip install webmcpgate
+uvx webmcpgate --version
+```
+
 ### 免安装直接运行
 
 ```bash
@@ -42,7 +50,7 @@ PYTHONPATH=src python -B -m webmcpgate --version
 python -B examples/run_demo.py
 ```
 
-### 可选本地安装
+### 源码 / 可编辑安装
 
 ```bash
 python -m pip install --no-deps -e .
