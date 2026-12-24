@@ -1,14 +1,14 @@
 # webmcpgate
 
 [![CI](https://github.com/LeeJUNhao791/webmcpgate/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/LeeJUNhao791/webmcpgate/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/webmcpgate?include_prereleases)](https://github.com/LeeJUNhao791/webmcpgate/releases)
+[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/webmcpgate)](https://github.com/LeeJUNhao791/webmcpgate/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 [English](README.md) | **简体中文**
 
 **面向 WebMCP（`navigator.modelContext`）浏览器代理工具暴露面的离线静态安全、跨域 iframe/CSP 边界与 Schema 膨胀契约门禁 — 纯 Python 3.11+ 标准库，零第三方运行时依赖，零浏览器执行。**
 
-> 请在全新虚拟环境中安装此预览版。
+> 建议在全新虚拟环境中安装 `v0.1.0`（`pip install .` 或可编辑安装）。GitHub 标签 `v0.1.0` 与 `pyproject.toml` 中的 `0.1.0` 一致；`webmcpgate --version` 输出 `webmcpgate 0.1.0`。
 
 *纯 Python 3.11+ 标准库 &middot; 零第三方运行时依赖 &middot; 零浏览器/JS 运行 &middot; 跨平台（Linux / macOS / Windows）*
 
@@ -85,7 +85,7 @@ webmcpgate scan path/to/site --profile strict --format json
 | --- | --- | --- |
 | `webmcpgate scan <path>` | 对目录或单文件执行只读离线静态扫描（支持 `.html`、`.htm`、`.js`、`.mjs`、`.cjs`、`.ts`、`.tsx`、`.jsx`、`.json`、`_headers`、`vercel.json`、`netlify.toml`） | `--profile default\|strict\|checkout`, `--format text\|json\|markdown\|html`, `--out <new-dir>`, `--fail-on high\|medium\|low`, `--max-files N`, `--max-file-bytes N` |
 | `webmcpgate profiles` | 列出内置 WebMCP 严格度配置与静态预算阈值 | `--format text\|json` |
-| `webmcpgate --version` | 输出已安装版本号（`webmcpgate 0.1.0-preview.1`）并退出 `0` | — |
+| `webmcpgate --version` | 输出已安装版本号（`webmcpgate 0.1.0`）并退出 `0` | — |
 
 ### 三态退出码契约
 
