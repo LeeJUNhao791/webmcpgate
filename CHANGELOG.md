@@ -2,6 +2,14 @@
 
 All notable changes to `webmcpgate` are documented in this file.
 
+## [v0.1.1] - 2026-12-25
+
+Maintenance release (`0.1.1` in `pyproject.toml`; `webmcpgate --version` outputs `webmcpgate 0.1.1`).
+
+### Changed
+- Aligned `.github/workflows/publish-pypi.yml` (OIDC Trusted Publishing for `webmcpgate`), PEP 639 packaging metadata (`pyproject.toml`), `MANIFEST.in` source-distribution rules, and macOS CI matrix trimming inside the tagged `v0.1.1` release.
+- Bumped package version, CLI `--version` output (`webmcpgate 0.1.1`), SVG version badge, and README references from `0.1.0` to `0.1.1`.
+
 ## [v0.1.0] - 2026-12-24
 
 First stable release (`0.1.0` in `pyproject.toml`; `webmcpgate --version` outputs `webmcpgate 0.1.0`).

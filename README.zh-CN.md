@@ -8,7 +8,7 @@
 
 **面向 WebMCP（`navigator.modelContext`）浏览器代理工具暴露面的离线静态安全、跨域 iframe/CSP 边界与 Schema 膨胀契约门禁 — 纯 Python 3.11+ 标准库，零第三方运行时依赖，零浏览器执行。**
 
-> 发布至 PyPI 后可直接安装 `v0.1.0`（`pip install webmcpgate` / `uvx webmcpgate`），也可在全新虚拟环境中从源码安装（`pip install .`）。GitHub 标签 `v0.1.0` 与 `pyproject.toml` 中的 `0.1.0` 一致；`webmcpgate --version` 输出 `webmcpgate 0.1.0`。
+> 发布至 PyPI 后可直接安装 `v0.1.1`（`pip install webmcpgate` / `uvx webmcpgate`），也可在全新虚拟环境中从源码安装（`pip install .`）。GitHub 标签 `v0.1.1` 与 `pyproject.toml` 中的 `0.1.1` 一致；`webmcpgate --version` 输出 `webmcpgate 0.1.1`。
 
 *纯 Python 3.11+ 标准库 &middot; 零第三方运行时依赖 &middot; 零浏览器/JS 运行 &middot; 跨平台（Linux / macOS / Windows）*
 
@@ -93,7 +93,7 @@ webmcpgate scan path/to/site --profile strict --format json
 | --- | --- | --- |
 | `webmcpgate scan <path>` | 对目录或单文件执行只读离线静态扫描（支持 `.html`、`.htm`、`.js`、`.mjs`、`.cjs`、`.ts`、`.tsx`、`.jsx`、`.json`、`_headers`、`vercel.json`、`netlify.toml`） | `--profile default\|strict\|checkout`, `--format text\|json\|markdown\|html`, `--out <new-dir>`, `--fail-on high\|medium\|low`, `--max-files N`, `--max-file-bytes N` |
 | `webmcpgate profiles` | 列出内置 WebMCP 严格度配置与静态预算阈值 | `--format text\|json` |
-| `webmcpgate --version` | 输出已安装版本号（`webmcpgate 0.1.0`）并退出 `0` | — |
+| `webmcpgate --version` | 输出已安装版本号（`webmcpgate 0.1.1`）并退出 `0` | — |
 
 ### 三态退出码契约
 

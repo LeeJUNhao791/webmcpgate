@@ -20,7 +20,7 @@
   <!-- Header -->
   <text x="36" y="48" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="700">webmcpgate</text>
   <rect x="200" y="27" width="144" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
-  <text x="272" y="44" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">v0.1.0</text>
+  <text x="272" y="44" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">v0.1.1</text>
   <text x="36" y="76" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">Offline static security, iframe/CSP boundary, and schema-bloat gate for WebMCP (navigator.modelContext)</text>
 
   <!-- Left Panel: Vulnerable Checkout -->

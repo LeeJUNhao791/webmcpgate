@@ -8,7 +8,7 @@
 
 **Offline static security, cross-origin iframe/CSP boundary, and schema-bloat contract gate for WebMCP (`navigator.modelContext`) browser-agent tool surfaces — pure Python 3.11+ stdlib, zero runtime dependencies, zero browser execution.**
 
-> Install `v0.1.0` via PyPI once published (`pip install webmcpgate` / `uvx webmcpgate`) or from source in a fresh virtual environment (`pip install .`). GitHub tag `v0.1.0` matches `pyproject.toml` `0.1.0`; `webmcpgate --version` prints `webmcpgate 0.1.0`.
+> Install `v0.1.1` via PyPI once published (`pip install webmcpgate` / `uvx webmcpgate`) or from source in a fresh virtual environment (`pip install .`). GitHub tag `v0.1.1` matches `pyproject.toml` `0.1.1`; `webmcpgate --version` prints `webmcpgate 0.1.1`.
 
 *Pure Python 3.11+ standard library &middot; Zero third-party runtime dependencies &middot; Zero browser/JS execution &middot; Cross-platform (Linux, macOS, Windows)*
 
@@ -93,7 +93,7 @@ webmcpgate scan path/to/site --profile strict --format json
 | --- | --- | --- |
 | `webmcpgate scan <path>` | Offline static scan of a directory or single file (`.html`, `.htm`, `.js`, `.mjs`, `.cjs`, `.ts`, `.tsx`, `.jsx`, `.json`, `_headers`, `vercel.json`, `netlify.toml`) | `--profile default\|strict\|checkout`, `--format text\|json\|markdown\|html`, `--out <new-dir>`, `--fail-on high\|medium\|low`, `--max-files N`, `--max-file-bytes N` |
 | `webmcpgate profiles` | List built-in WebMCP strictness profiles and static budgets | `--format text\|json` |
-| `webmcpgate --version` | Print installed version (`webmcpgate 0.1.0`) and exit `0` | — |
+| `webmcpgate --version` | Print installed version (`webmcpgate 0.1.1`) and exit `0` | — |
 
 ### Three-State Exit Contract
 

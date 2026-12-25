@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "webmcpgate"
-version = "0.1.0"
+version = "0.1.1"
 description = "Offline static security, cross-origin iframe/CSP boundary, and schema-bloat contract gate for WebMCP (navigator.modelContext) browser-agent tool surfaces — pure Python 3.11+ stdlib, zero runtime dependencies, zero browser execution."
 readme = { file = "README.md", content-type = "text/markdown" }
 requires-python = ">=3.11"
